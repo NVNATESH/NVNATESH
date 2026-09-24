@@ -369,26 +369,6 @@ Advanced Data Structures  ███████████
 
 ---
 
-# 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NVNATESH&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
-
-</div>
-
----
-
-# 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/NVNATESH/NVNATESH/output/github-contribution-grid-snake.svg" width="95%"/>
-
-</div>
-
----
-
 # 🏅 Achievements & Highlights
 
 <div align="center">
