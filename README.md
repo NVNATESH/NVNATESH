@@ -17,70 +17,105 @@
 <br/>
 
 <p>
-  <a href="https://github.com/NVNATESH">
-    <img src="https://img.shields.io/badge/GitHub-NVNATESH-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://leetcode.com/">
-    <img src="https://img.shields.io/badge/LeetCode-700%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
+
+<a href="https://github.com/NVNATESH">
+<img src="https://img.shields.io/badge/GitHub-NVNATESH-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/">
+<img src="https://img.shields.io/badge/LeetCode-900%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+</a>
+
+<a href="https://www.codechef.com/users/falcon_11">
+<img src="https://img.shields.io/badge/CodeChef-2%E2%98%85%20%7C%20falcon__11-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
 </p>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+# 👨‍💻 About Me
 
 ```text
-🎓 Computer Science undergraduate
+🎓 Computer Science Undergraduate
 🧠 Exploring Machine Intelligence, AI & Generative AI
 💻 Full-Stack & Backend Developer
-⚡ Competitive Programmer | 700+ LeetCode problems
-🚀 Builder of real-world, scalable applications
-🏆 Hackathon & technical competition enthusiast
-🌱 Always learning, experimenting and shipping
+⚡ Competitive Programmer | 900+ LeetCode Problems
+🏆 CodeChef 2★ | Handle: falcon_11
+🚀 Builder of Real-World, Scalable Applications
+🏆 Hackathon & Technical Competition Enthusiast
+🌱 Always Learning, Experimenting & Shipping
 ```
 
-I'm a **Computer Science undergraduate at Aditya University** with a strong interest in **Machine Intelligence, Artificial Intelligence, backend engineering, and scalable software systems**.
+I'm a **Computer Science undergraduate at Aditya University** with a strong interest in **Machine Intelligence, Artificial Intelligence, Generative AI, backend engineering, and scalable software systems**.
 
-I enjoy solving complex problems with **Data Structures & Algorithms** and turning ideas into practical applications. My interests span from **MERN-stack development and real-time systems** to **AI-powered applications and competitive programming**.
+I enjoy solving complex problems using **Data Structures & Algorithms** and turning ideas into practical applications.
 
-I especially enjoy working on projects that combine **software engineering + intelligent systems + real-world impact**.
+My interests span:
+
+* 🧠 Machine Intelligence
+* 🤖 Generative AI & LLM applications
+* 💻 MERN-stack development
+* ⚙️ Backend engineering
+* ⚡ Real-time systems
+* 🧩 Competitive programming
+* ☁️ Scalable software architecture
+
+I especially enjoy building projects that combine:
+
+```text
+Software Engineering
+        +
+Artificial Intelligence
+        +
+Problem Solving
+        +
+Real-World Impact
+```
 
 > 💡 **Build → Solve → Learn → Iterate → Repeat**
 
 ---
 
-## 🧠 What I'm Currently Exploring
+# 🧠 What I'm Currently Exploring
 
 <table>
 <tr>
-<td width="50%">
 
-### 🤖 Machine Intelligence
+<td width="50%" valign="top">
+
+## 🤖 Machine Intelligence
 
 * Generative AI
 * LLM-powered applications
 * AI-assisted systems
 * Machine Learning
-* Intelligent recommendation systems
+* AI Agents
+* Recommendation Systems
+* Intelligent automation
 
 </td>
 
-<td width="50%">
+<td width="50%" valign="top">
 
-### ⚙️ Software Engineering
+## ⚙️ Software Engineering
 
 * Backend architecture
 * REST APIs
 * Real-time systems
 * Distributed systems
-* Scalable application design
+* Database design
+* System Design
+* Scalable application development
 
 </td>
+
 </tr>
 </table>
 
@@ -90,33 +125,58 @@ I especially enjoy working on projects that combine **software engineering + int
 
 <div align="center">
 
-### 💻 Languages
+## 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript,sql&perline=7" />
-
-<br/><br/>
-
-### 🌐 Frontend
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&perline=5" />
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript&perline=6"/>
 
 <br/><br/>
 
-### ⚙️ Backend & APIs
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&perline=5" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 
 <br/><br/>
 
-### 🗄️ Databases
+---
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,redis&perline=5" />
+## 🌐 Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,javascript,react,nextjs,tailwind&perline=6"/>
 
 <br/><br/>
 
-### ☁️ Tools & Platforms
+---
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,vercel&perline=6" />
+## ⚙️ Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&perline=5"/>
+
+<br/><br/>
+
+---
+
+## 🗄️ Databases
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,redis&perline=5"/>
+
+<br/><br/>
+
+---
+
+## 🤖 AI / Machine Learning
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow&perline=5"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Generative%20AI-LLM%20Applications-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Google-Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+
+<br/><br/>
+
+---
+
+## ☁️ Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,vercel&perline=6"/>
 
 </div>
 
@@ -127,25 +187,41 @@ I especially enjoy working on projects that combine **software engineering + int
 <div align="center">
 
 <table>
+
 <tr>
 
 <td width="50%" valign="top">
 
-<h3>🚨 DM-EAS</h3>
+<h2>🚨 DM-EAS</h2>
 
-<b>Disaster Management & Emergency Alert System</b>
+<h3>Disaster Management & Emergency Alert System</h3>
 
-<br/><br/>
+<p>
+A real-time incident management and emergency response platform designed to connect citizens, authorities and administrators.
+</p>
 
-Real-time emergency incident management platform designed to connect citizens, authorities and administrators.
+<br/>
 
-<br/><br/>
+<b>🔥 Core Features</b>
 
-<b>Core Technologies</b>
+```text
+🚨 Incident Reporting
+📍 Geospatial Tracking
+🗺️ Interactive Live Map
+🔐 Role-Based Access Control
+👮 Authority Management
+⚡ Real-Time Socket.IO Updates
+🆘 Emergency SOS Alerts
+📊 Analytics Dashboard
+🤖 AI-Assisted Verification
+```
 
-`MERN` `MongoDB` `Socket.IO` `JWT` `Leaflet`
+<b>🛠️ Technologies</b>
 
-<br/><br/>
+`React` `Node.js` `Express` `MongoDB`
+`Socket.IO` `JWT` `Leaflet`
+
+<br/>
 
 <a href="https://github.com/NVNATESH/Disaster-Management-Emergency-Alert-System">
 <img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
@@ -155,21 +231,36 @@ Real-time emergency incident management platform designed to connect citizens, a
 
 <td width="50%" valign="top">
 
-<h3>💬 AlgoTalk</h3>
+<h2>💬 AlgoTalk</h2>
 
-<b>AI-Powered Competitive Programming Platform</b>
+<h3>AI-Powered Competitive Programming Platform</h3>
 
-<br/><br/>
+<p>
+A collaborative competitive programming and learning platform combining AI assistance, real-time collaboration and interview preparation.
+</p>
 
-A collaborative learning environment combining competitive programming, AI assistance, real-time collaboration and interview preparation.
+<br/>
 
-<br/><br/>
+<b>🔥 Core Features</b>
 
-<b>Core Technologies</b>
+```text
+🧠 AI Problem Generation
+💻 Collaborative Coding
+⚡ Real-Time Synchronization
+🎯 Structured Upsolving
+🎤 AI Mock Interviews
+📚 Learning Dashboard
+🏆 Groups & Challenges
+📈 Contest Analysis
+🤖 AI Recommendations
+```
 
-`Next.js` `Node.js` `MongoDB` `Redis` `Yjs` `Gemini`
+<b>🛠️ Technologies</b>
 
-<br/><br/>
+`Next.js` `TypeScript` `Node.js`
+`MongoDB` `Redis` `Yjs` `WebRTC` `Gemini`
+
+<br/>
 
 <a href="https://github.com/NVNATESH/AlgoTalk">
 <img src="https://img.shields.io/badge/VIEW%20PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
@@ -178,6 +269,7 @@ A collaborative learning environment combining competitive programming, AI assis
 </td>
 
 </tr>
+
 </table>
 
 </div>
@@ -188,12 +280,13 @@ A collaborative learning environment combining competitive programming, AI assis
 
 <div align="center">
 
-|    🧠 Problem Solving   | 🤖 Artificial Intelligence |     ⚙️ Engineering    |
-| :---------------------: | :------------------------: | :-------------------: |
-|     Data Structures     |        Generative AI       |    Backend Systems    |
-|        Algorithms       |      Machine Learning      |       REST APIs       |
-| Competitive Programming |          AI Agents         |   Real-Time Systems   |
-|       Optimization      |   Recommendation Systems   | Scalable Architecture |
+|    🧠 Problem Solving   | 🤖 Artificial Intelligence | ⚙️ Software Engineering |
+| :---------------------: | :------------------------: | :---------------------: |
+|     Data Structures     |        Generative AI       |     Backend Systems     |
+|        Algorithms       |      Machine Learning      |        REST APIs        |
+| Competitive Programming |          AI Agents         |    Real-Time Systems    |
+|       Optimization      |   Recommendation Systems   |  Scalable Architecture  |
+|   Dynamic Programming   |      LLM Applications      |   Distributed Systems   |
 
 </div>
 
@@ -203,27 +296,56 @@ A collaborative learning environment combining competitive programming, AI assis
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/LeetCode-700%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Max%20Rating-1760-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Focus-DSA%20%26%20Algorithms-22C55E?style=for-the-badge"/>
+<a href="https://leetcode.com/">
+
+<img src="https://img.shields.io/badge/LeetCode-900%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+
+</a>
+
+<a href="https://www.codechef.com/users/falcon_11">
+
+<img src="https://img.shields.io/badge/CodeChef-2%E2%98%85%20%7C%20falcon__11-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/LeetCode-Max%20Rating%201813-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/CodeChef-2%20Star-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Focus-DSA%20%26%20Competitive%20Programming-22C55E?style=for-the-badge"/>
 
 </div>
 
-### 🧠 Problem-Solving Focus
+<br/>
+
+<div align="center">
+
+|     Platform    |    Handle   |             Achievement             |
+| :-------------: | :---------: | :---------------------------------: |
+| 🟠 **LeetCode** |  `NVNATESH` | **900+ Problems • 1813 Max Rating** |
+| 🟤 **CodeChef** | `falcon_11` |                **2★**               |
+
+</div>
+
+---
+
+## 🧠 Problem-Solving Focus
 
 ```text
-Arrays & Strings       ████████████████████
-Trees & Graphs         ██████████████████
-Dynamic Programming    █████████████████
-Binary Search          ████████████████
-Greedy Algorithms      ███████████████
-Backtracking           ██████████████
-Number Theory          ████████████
-Advanced Data Structures
+Arrays & Strings          ████████████████████
+Trees & Graphs            ██████████████████
+Dynamic Programming       █████████████████
+Binary Search             ████████████████
+Greedy Algorithms         ███████████████
+Backtracking              ██████████████
+Number Theory             ████████████
+Advanced Data Structures  ███████████
 ```
 
-> 🧩 I believe competitive programming is not only about solving problems —
-> it is about developing the ability to **think precisely under constraints**.
+> 🧩 Competitive programming has strengthened my ability to analyze constraints,
+> recognize patterns, optimize algorithms, and solve problems under time pressure.
 
 ---
 
@@ -272,13 +394,14 @@ Advanced Data Structures
 <div align="center">
 
 <table>
+
 <tr>
 
 <td align="center" width="25%">
 
 ### 🧩
 
-**700+**
+**900+**
 
 LeetCode Problems
 
@@ -288,9 +411,19 @@ LeetCode Problems
 
 ### ⭐
 
-**1760**
+**1813**
 
 Max LeetCode Rating
+
+</td>
+
+<td align="center" width="25%">
+
+### 🟤
+
+**2★**
+
+CodeChef
 
 </td>
 
@@ -304,25 +437,33 @@ SQL Competition
 
 </td>
 
-<td align="center" width="25%">
-
-### 🎓
-
-**8.8**
-
-CGPA
-
-</td>
-
 </tr>
+
 </table>
 
 </div>
 
-### 🏆 Notable Achievement
+<br/>
+
+### 🏆 SQL Competition
 
 **4th Position — SQL Competition**
-Aditya University × Oracle Academy
+
+**Aditya University × Oracle Academy**
+
+---
+
+# 🎓 Education
+
+<div align="center">
+
+### 🎓 B.Tech — Computer Science & Engineering
+
+**Aditya University**
+
+**CGPA: 8.8**
+
+</div>
 
 ---
 
@@ -330,11 +471,17 @@ Aditya University × Oracle Academy
 
 When I'm away from the terminal, you'll probably find me:
 
-📸 **Landscape Photography** — capturing landscapes, light and moments.
+### 📸 Landscape Photography
 
-✈️ **Travel** — exploring new places, cultures and experiences.
+Capturing landscapes, light, architecture and interesting moments.
 
-🧭 **Exploration** — because good ideas often come from stepping outside familiar environments.
+### ✈️ Travel
+
+Exploring new places, cultures and experiences.
+
+### 🧭 Exploration
+
+I enjoy discovering new environments and getting perspectives outside the usual technical routine.
 
 > *Code builds systems. Travel builds perspective.*
 
@@ -348,13 +495,52 @@ When I'm away from the terminal, you'll probably find me:
 ┌──────────────────────────────────────────────────────┐
 │                                                      │
 │   🤖 Generative AI & LLM Applications                │
+│                                                      │
 │   🧠 Advanced Data Structures & Algorithms            │
+│                                                      │
 │   ⚙️ Backend & System Design                         │
+│                                                      │
 │   🌐 Distributed & Real-Time Systems                 │
+│                                                      │
 │   ☁️ Cloud & Production Deployment                   │
+│                                                      │
 │   🔬 Machine Intelligence                            │
 │                                                      │
 └──────────────────────────────────────────────────────┘
+```
+
+</div>
+
+---
+
+# 💡 My Development Philosophy
+
+<div align="center">
+
+```text
+                    ┌───────────────┐
+                    │     IDEA      │
+                    └───────┬───────┘
+                            ↓
+                    ┌───────────────┐
+                    │    EXPLORE    │
+                    └───────┬───────┘
+                            ↓
+                    ┌───────────────┐
+                    │     BUILD     │
+                    └───────┬───────┘
+                            ↓
+                    ┌───────────────┐
+                    │     TEST      │
+                    └───────┬───────┘
+                            ↓
+                    ┌───────────────┐
+                    │    IMPROVE    │
+                    └───────┬───────┘
+                            ↓
+                    ┌───────────────┐
+                    │     SHIP      │
+                    └───────────────┘
 ```
 
 </div>
@@ -366,19 +552,33 @@ When I'm away from the terminal, you'll probably find me:
 <div align="center">
 
 <a href="https://www.linkedin.com/">
+
 <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+
 </a>
 
 <a href="mailto:YOUR_EMAIL@example.com">
+
 <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+
 </a>
 
 <a href="https://github.com/NVNATESH">
+
 <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
+
+</a>
+
+<a href="https://www.codechef.com/users/falcon_11">
+
+<img src="https://img.shields.io/badge/CodeChef-falcon__11-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+
 </a>
 
 <a href="https://leetcode.com/">
+
 <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+
 </a>
 
 </div>
