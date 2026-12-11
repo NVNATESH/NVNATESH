@@ -23,7 +23,7 @@
 </a>
 
 <a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-900%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/LeetCode-950%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
 <a href="https://www.codechef.com/users/falcon_11">
@@ -296,21 +296,21 @@ A collaborative competitive programming and learning platform combining AI assis
 
 <div align="center">
 
-<a href="https://leetcode.com/">
+<a href="https://www.linkedin.com/in/venkatanateshnallam/">
 
-<img src="https://img.shields.io/badge/LeetCode-900%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/LeetCode-950%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
 
 </a>
 
 <a href="https://www.codechef.com/users/falcon_11">
 
-<img src="https://img.shields.io/badge/CodeChef-2%E2%98%85%20%7C%20falcon__11-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+<img src="https://img.shields.io/badge/CodeChef-2%E2%98%85%20%7C%20falcon_11-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
 
 </a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/LeetCode-Max%20Rating%201813-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/LeetCode-Max%20Rating%201840-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
 
 <img src="https://img.shields.io/badge/CodeChef-2%20Star-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
 
@@ -324,7 +324,7 @@ A collaborative competitive programming and learning platform combining AI assis
 
 |     Platform    |    Handle   |             Achievement             |
 | :-------------: | :---------: | :---------------------------------: |
-| 🟠 **LeetCode** |  `NVNATESH` | **900+ Problems • 1813 Max Rating** |
+| 🟠 **LeetCode** | `falcon_11` | **950+ Problems • 1840 Max Rating** |
 | 🟤 **CodeChef** | `falcon_11` |                **2★**               |
 
 </div>
@@ -381,7 +381,7 @@ Advanced Data Structures  ███████████
 
 ### 🧩
 
-**900+**
+**950+**
 
 LeetCode Problems
 
@@ -391,7 +391,7 @@ LeetCode Problems
 
 ### ⭐
 
-**1813**
+**1840**
 
 Max LeetCode Rating
 
@@ -441,7 +441,7 @@ SQL Competition
 
 **Aditya University**
 
-**CGPA: 8.8**
+**CGPA: 8.6**
 
 </div>
 
@@ -531,13 +531,13 @@ I enjoy discovering new environments and getting perspectives outside the usual 
 
 <div align="center">
 
-<a href="https://www.linkedin.com/">
+<a href="https://www.linkedin.com/in/venkatanateshnallam/">
 
 <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 
 </a>
 
-<a href="mailto:YOUR_EMAIL@example.com">
+<a href="mailto:nvnatesh.1@gmail.com">
 
 <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 
@@ -551,13 +551,13 @@ I enjoy discovering new environments and getting perspectives outside the usual 
 
 <a href="https://www.codechef.com/users/falcon_11">
 
-<img src="https://img.shields.io/badge/CodeChef-falcon__11-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+<img src="https://img.shields.io/badge/CodeChef-falcon_11-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
 
 </a>
 
-<a href="https://leetcode.com/">
+<a href="https://leetcode.com/falcon_11">
 
-<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/LeetCode-falcon_11-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
 
 </a>
 
