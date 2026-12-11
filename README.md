@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=220&section=header&text=Nallam Venkata%20Natesh&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20%7C%20Software%20Engineering%20%7C%20AI&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=220&section=header&text=Nallam%20Venkata%20Natesh&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20%7C%20Software%20Engineering%20%7C%20AI&descAlignY=58&descSize=18" width="100%"/>
 
 <br/>
 
