@@ -296,7 +296,7 @@ A collaborative competitive programming and learning platform combining AI assis
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/venkatanateshnallam/">
+<a href="https://leetcode.com/u/falcon_11/">
 
 <img src="https://img.shields.io/badge/LeetCode-950%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
 
