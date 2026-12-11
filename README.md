@@ -30,7 +30,7 @@
 <img src="https://img.shields.io/badge/CodeChef-2%E2%98%85%20%7C%20falcon__11-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/">
+<a href="https://www.linkedin.com/in/venkatanateshnallam/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
