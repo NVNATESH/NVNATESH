@@ -9,7 +9,7 @@
   <a href="https://www.codechef.com/users/falcon_11">CodeChef</a>
 </p>
 
-I’m **Natesh**, a Computer Science and Engineering undergraduate at **Aditya University**. I build full-stack web applications and compete in programming contests.
+I'm **Natesh**, an AI engineer and Computer Science and Engineering undergraduate at **Aditya University**. I'm learning system design, build full-stack web applications, and compete in programming contests.
 
 I’m interested in how backend systems keep people in sync, whether they’re editing the same line of code or tracking an emergency on a live map.
 
