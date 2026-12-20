@@ -1,4 +1,4 @@
-## AI Engineer
+## AI Engineer | System Design
 
 <p align="center">
   <img src="./natesh.png" width="100%" alt="Nallam Venkata Natesh — Full-stack developer">
