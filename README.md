@@ -1,4 +1,4 @@
-## AI Engineer | Learning System Design
+## AI Engineer
 
 <p align="center">
   <img src="./natesh.png" width="100%" alt="Nallam Venkata Natesh — Full-stack developer">
@@ -11,7 +11,7 @@
   <a href="https://www.codechef.com/users/falcon_11">CodeChef</a>
 </p>
 
-I'm **Natesh**, an AI engineer and Computer Science and Engineering undergraduate at **Aditya University**. I build full-stack web applications, compete in programming contests, and am learning system design.
+I'm **Natesh**, an AI engineer and Computer Science and Engineering undergraduate at **Aditya University**. I build full-stack web applications, compete in programming contests.
 
 I’m interested in how backend systems keep people in sync, whether they’re editing the same line of code or tracking an emergency on a live map.
 
